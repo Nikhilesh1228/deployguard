@@ -12,7 +12,7 @@ license = { text = "MIT" }
 authors = [{ name = "Nikhilesh1228" }]
 dependencies = [
   "alembic>=1.14,<2",
-  "fastapi>=0.115,<1",
+  "fastapi>=0.139.0,<1",
   "httpx>=0.28,<1",
   "prometheus-client>=0.21,<1",
   "psycopg[binary]>=3.2,<4",
