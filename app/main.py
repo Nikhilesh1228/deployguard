@@ -13,7 +13,7 @@ from app.core.config import get_settings
 from app.core.logging import configure_logging
 from app.db.base import Base
 from app.db.session import engine
-from app.models import Deployment, Incident  # noqa: F401
+from app.models import AgentAuditLog, Deployment, Incident, PendingAction  # noqa: F401
 from app.observability.metrics import HTTP_DURATION, HTTP_REQUESTS
 
 settings = get_settings()

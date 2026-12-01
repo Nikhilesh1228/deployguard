@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     admin_username: str = "admin"
     admin_password: str = "change-me"
     cors_origins: list[str] = Field(default_factory=lambda: ["http://localhost:3000"])
+    hitl_risk_score_threshold: int = 70
+    rag_min_similarity: float = 0.08
 
     @field_validator("cors_origins", mode="before")
     @classmethod
